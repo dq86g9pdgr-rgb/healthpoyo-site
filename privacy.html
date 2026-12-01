@@ -63,11 +63,14 @@
   </ul>
   <p>提供元: Google LLC<br>プライバシーポリシー: <a href="https://policies.google.com/privacy">https://policies.google.com/privacy</a></p>
 
-  <p><strong>(2) Firebase Remote Config（アプリ設定・必須更新バージョンの確認）</strong><br>アプリの安全な運用のために最低必須バージョン等の設定値を取得する際、アプリインスタンスID、端末モデル、OSバージョン、アプリバージョン等が Google LLC に送信されます。</p>
+  <p><strong>(2) Firebase Analytics / Firebase Remote Config（利用状況の分析・必須更新バージョンの確認）</strong><br>アプリの機能改善（どの画面や機能がどれくらい使われているかの集計）および安全なバージョン運用のため、アプリ内の操作イベント、アプリインスタンスID、端末モデル、OSバージョン、アプリバージョン等が Google LLC に送信されます。<strong>なお、歩数・睡眠時間・体重などのヘルスケア（HealthKit）の実数値データが Firebase Analytics に送信されることは一切ありません。</strong></p>
   <p>提供元: Google LLC<br>Firebase のプライバシーとセキュリティ: <a href="https://firebase.google.com/support/privacy">https://firebase.google.com/support/privacy</a></p>
 
+  <p><strong>(3) RevenueCat（サブスクリプション購入状態の管理）</strong><br>定期購読「広告スキップパス」の有効確認および機種変更時の購入復元のために RevenueCat を利用しています。匿名のアプリ利用者IDおよび Apple の購入レシート情報のみが処理され、氏名・クレジットカード番号・健康データが送信されることはありません。</p>
+  <p>提供元: RevenueCat, Inc.<br>プライバシーポリシー: <a href="https://www.revenuecat.com/privacy/">https://www.revenuecat.com/privacy/</a></p>
+
   <h2>5. アプリ内課金（サブスクリプション）について</h2>
-  <p>定期購読「広告スキップパス」の決済処理は Apple（App Store）が行います。開発者がクレジットカード番号などの決済情報を受け取ることはありません。購入状態の確認は Apple の StoreKit を通じて端末上で行われます。</p>
+  <p>定期購読「広告スキップパス」の決済処理は Apple（App Store）が行います。開発者がクレジットカード番号などの決済情報を受け取ることはありません。購入状態の確認および復元は Apple の StoreKit および RevenueCat を通じて行われます。</p>
 
   <h2>6. 通知について</h2>
   <p>本アプリは、「おさんぽ」の完了などをお知らせするために端末内で生成されるローカル通知を使用します。通知のために外部サーバーへ情報が送信されることはありません。iPhone の「設定」からいつでもオフにできます。</p>
@@ -114,11 +117,12 @@
   <h2>4. Third-Party Services</h2>
   <ul>
     <li><strong>Google AdMob</strong> (rewarded ads): May collect device identifiers, coarse location, ad interaction data, and diagnostics under <a href="https://policies.google.com/privacy">Google&#x27;s Privacy Policy</a>. No HealthKit data is ever shared with AdMob.</li>
-    <li><strong>Firebase Remote Config</strong> (minimum required version check): Collects app instance ID and version metadata under <a href="https://firebase.google.com/support/privacy">Firebase Privacy and Security</a>.</li>
+    <li><strong>Firebase Analytics &amp; Remote Config</strong> (feature usage analytics &amp; minimum required version check): Collects anonymous app instance ID, in-app feature interaction events, and version metadata under <a href="https://firebase.google.com/support/privacy">Firebase Privacy and Security</a>. <strong>No HealthKit values (steps, sleep, or weight) are ever transmitted to Firebase.</strong></li>
+    <li><strong>RevenueCat</strong> (subscription entitlement management): Processes anonymous app user IDs and App Store purchase receipts to verify &amp; restore subscriptions under <a href="https://www.revenuecat.com/privacy/">RevenueCat&#x27;s Privacy Policy</a>.</li>
   </ul>
 
   <h2>5. In-App Purchases &amp; Local Notifications</h2>
-  <p>Subscription payments (&quot;Ad-Skip Pass&quot;) are processed directly by Apple via StoreKit. Local notifications are scheduled on-device only.</p>
+  <p>Subscription payments (&quot;Ad-Skip Pass&quot;) are processed by Apple via StoreKit and verified via RevenueCat. Local notifications are scheduled on-device only.</p>
 
   <h2>6. Contact</h2>
   <p>RYOYA GOJO<br>Email: <a href="mailto:gojoryoyaapp@gmail.com">gojoryoyaapp@gmail.com</a></p>
